@@ -1,0 +1,383 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/* Général */
+*{
+    margin:0;
+    font-family: "Open Sans", sans-serif;
+}
+
+h1,h2{
+    font-family: "Kanit", sans-serif;
+    color:#F17124;
+}
+
+a{
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+a:hover{
+    transition: all 0.3s ease-in-out;
+}
+
+.btn{
+    font-family: "Kanit", sans-serif;
+    font-size: 23px;
+    border: 1px solid #F17124;
+    padding: 6px 28px;
+    display: block;
+    width: fit-content;
+    border-radius: 25px;
+    color: #F17124;
+    transition: all 0.3s ease-in-out;
+}
+.btn:hover{
+    background: linear-gradient(90deg,rgba(241, 113, 36, 1) 0%, rgba(242, 187, 153, 1) 100%, rgba(232, 173, 137, 1) 24%);
+    color:#fff;
+    transition: all 0.3s ease-in-out;
+}
+/* Header */
+
+#burger{
+    display: none;
+}
+
+header{
+    max-width: 1440px;
+    margin:auto;
+    display: flex;
+    justify-content: space-between;
+    gap:15px;
+    padding:15px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    gap:30px;
+}
+
+header nav ul a{
+    color:#000;
+}
+header nav ul a:hover,
+header nav ul .active{
+    color:#F17124;
+}
+
+/* Main */
+
+/* About */
+#about{
+    background-color: #fafafa;
+}
+
+#about div{
+    max-width: 1440px;
+    margin:auto;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 120px;
+    padding:0 15px;
+}
+
+#about img{
+    width:100%;
+}
+
+#about h1{
+    font-size: 53px;
+    text-transform: uppercase;
+    display: flex;
+}
+
+h1 span{
+    font-size: 30px;
+    display: block;
+    margin-top: 11px;
+    font-weight: 900;
+}
+
+#about p{
+    font-size: 24px;
+    width:80%;
+}
+
+#about .btn{
+    margin-top: 25px;
+}
+
+/* Hagile */
+
+#hagile .img{
+    min-height: 480px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+
+#hagile img{
+    min-width: 380px;
+}
+
+#hagile .bgc{
+    background-color: #F17124;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+#hagile .bgc p{
+    max-width: 1148px;
+    margin:auto;
+    padding:0 15px;
+    text-align: center;
+    color: #fff;
+    font-size: 23px;
+}
+
+/* info */
+
+#info{
+    max-width: 1440px;
+    margin:50px auto;
+    padding:0 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap:15px;
+}
+
+#info article{
+    padding:40px;
+}
+
+#info article:nth-child(1){
+    background-image:url(../img/01.png);
+    background-repeat: no-repeat;
+}
+#info article:nth-child(2){
+    background-image:url(../img/02.png);
+    background-repeat: no-repeat;
+}
+#info article:nth-child(3){
+    background-image:url(../img/03.png);
+    background-repeat: no-repeat;
+}
+
+#info h2{
+    text-transform: uppercase;
+    margin:50px 18px;
+    font-size: 31px;
+    font-weight: 400;
+}
+
+/* Background */
+
+#background{
+    /* min-height: 480px; */
+    background-image: url(../img/Photo-accueil-scaled.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+#background div{
+    background-color: #00000042;
+    height: 480px;
+    display: flex;
+    align-items: center;
+}
+
+#background article{
+    max-width: 1440px;
+    margin: auto;
+    color: #fff;
+    padding:0 15px;
+    width: -webkit-fill-available;
+}
+#background article p{
+    font-size: 23px;
+    margin-bottom: 25px;
+    max-width: 466px;
+}
+
+#background article .btn{
+    color: #fff;
+    border-color: #fff;
+}
+
+#background article .btn:hover{
+    border-color: #F17124;
+}
+
+/* Contact */
+
+#contact{
+    max-width: 1440px;
+    margin:80px auto;
+    padding: 0 15px;
+    display: grid;
+    grid-template-columns: 56% auto;
+    gap:50px;
+}
+
+#contact article{
+    background-color: #343A40;
+    padding:20px;
+}
+
+#contact h2{
+    font-size: 31px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+#contact form{
+    display: grid;
+    gap:12px;
+    padding:20px
+}
+
+#contact form div{
+    display: grid;
+}
+
+#contact form label{
+    color:#c9c9c9;
+    font-size: 18px;
+    margin-bottom: 12px;
+    line-height: 35px;
+}
+
+#contact form input,
+#contact form textarea{
+    border:1px solid #fff;
+    border-radius: 20px;
+    padding: 12px;
+    background-color: transparent;
+    color:#c9c9c9;
+    font-size: 18px;
+}
+
+::placeholder{
+    font-size: 16px;
+    color:#c9c9c9;
+}
+
+#contact form div p{
+    font-size: 18px;
+    color:#c9c9c9;
+    margin: 20px 0;
+}
+
+#contact form div:last-of-type{
+    display: block;
+}
+
+#contact form input[type="submit"]{
+    border-color: #F17124;
+    padding: 2px 22px;
+    cursor: pointer;
+    font-size: 21px;
+    font-family: "Kanit", sans-serif;
+    margin-top: 25px;
+    color:#F17124;
+}
+
+#contact form input[type="submit"]:hover{
+    transition: all 0.3s ease-in-out;
+    color:#fff;
+}
+
+#infocontact{
+    height: fit-content;
+    display: grid;
+    gap: 40px;
+}
+#infocontact p{
+    color:#c9c9c9;
+    font-size: 16px;
+}
+
+#infocontact .infotext{
+    font-size: 20px;
+    color:#F17124;
+}
+
+a.infotext:hover{
+    opacity: 0.7;
+}
+/* Footer */
+
+footer{
+    background-color: #EFEFEF;
+}
+
+.copyright{
+    text-align: center;
+    padding:15px;
+    color:#F17124;
+}
+.copyright a{
+    color:#F17124;
+    &:hover{
+        opacity: 0.7;
+    }
+}
+
+/* Responsive tablette */
+
+@media screen and (max-width:1024px){
+
+    #burger{
+        display: block;
+    }
+
+    header nav{
+        display: none;
+    }
+
+    #about{
+        gap:50px;
+    }
+
+    #info{
+        grid-template-columns: 1fr 1fr;
+    }
+
+    #info article:nth-child(1){
+        grid-column: 1 / 3;
+        grid-row: 1;
+    }
+
+    #contact{
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Responsive mobile */
+
+@media screen and (max-width:767px){
+
+    #hagile img {
+        min-width: 0;
+        width: 100%;
+        padding: 30px;
+    }
+
+    #info,
+    #about > div{
+        grid-template-columns: 1fr;
+    }
+
+    #info article:nth-child(1){
+        grid-column: 1;
+        grid-row: 1;
+    }
+    #contact form{
+        padding: 0;
+    }
+}
